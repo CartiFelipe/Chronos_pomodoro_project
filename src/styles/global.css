@@ -5,6 +5,7 @@
 }
 html {
   font-size: 62.5%;
+  height: 100%;
 }
 body {
   font-family:
@@ -22,4 +23,11 @@ body {
   font-size: 1.6rem; /* 16px */
   background: var(--gray-900);
   color: var(--text-default);
+  height: 100%;
+  padding-top: 1px;
+}
+
+div#root {
+  height: 100%;
+  border-top: 1px solid black;
 }
