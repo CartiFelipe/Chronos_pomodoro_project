@@ -1,11 +1,13 @@
 import "./styles/theme.css";
 import "./styles/global.css";
+import Container from "./components/Container";
+import { Logo } from "./components/Logo";
 
-function App() {
+export function App() {
   return (
-    <>
-      <h1>Olá caio</h1>
-    </>
+    <Container>
+      <Logo />
+    </Container>
   );
 }
 
