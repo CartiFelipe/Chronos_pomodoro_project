@@ -1,14 +1,9 @@
 import "./styles/theme.css";
 import "./styles/global.css";
-import { TaskContextProvider } from "./contexts/TaskContext/provider";
-import Router from "./Router";
+import Router from "./router";
 
 export function App() {
-  return (
-    <TaskContextProvider>
-      <Router />
-    </TaskContextProvider>
-  );
+  return <Router />;
 }
 
 export default App;
